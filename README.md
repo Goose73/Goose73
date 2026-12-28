@@ -14,5 +14,4 @@ New mods will be added here as I build them.
 
 ## Other projects
 
-- [**OpenCode AI Team**](https://github.com/Goose73/opencode-ai-team) — a reusable multi-agent AI software development team for OpenCode.
-- [**VeloForge**](https://github.com/Goose73/veloforge) — static cycling shop prototype.
+- [**VeloForge**](https://github.com/Goose73/veloforge) — static cycling shop prototype. A college project for my BTEC IT course.
