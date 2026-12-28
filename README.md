@@ -1,17 +1,17 @@
-# Hi, I'm Goose 👋
+# Hey, I'm Goose 👋
 
-I'm a sixth-form student in the UK studying A-Level Computer Science, BTEC IT and BTEC Film & Media Production. I build small software projects, mostly in Java, C#, Kotlin and JavaScript, and I'm getting into Minecraft content creation and making my own mods.
+I'm in sixth form studying A-Level Computer Science, BTEC IT and BTEC Film & Media Production. I build small projects in Java, C#, Kotlin and JavaScript, and I'm getting into Minecraft content creation and making my own mods.
 
 ## 🎮 Minecraft Mods
 
-I make Fabric mods for Minecraft. This is where they live:
+I make Fabric mods for Minecraft. Here's what I've made so far:
 
 | Mod | Minecraft version | What it does |
 | --- | --- | --- |
-| [**CombatConfig**](https://github.com/Goose73/CombatConfig) | 26.2 | Server-side Fabric mod that tags players in PvP combat, with elytra restrictions and a configurable post-combat cooldown. |
+| [**CombatConfig**](https://github.com/Goose73/CombatConfig) | 26.2 | My server-side mod. It tags players in PvP, stops them using elytra while they're tagged, and can add a cooldown afterwards. |
 
-New mods will be added here as I build them.
+More mods coming soon.
 
 ## Other projects
 
-- [**VeloForge**](https://github.com/Goose73/veloforge) — static cycling shop prototype. A college project for my BTEC IT course.
+- [**VeloForge**](https://github.com/Goose73/veloforge): a static cycling shop prototype I made for my BTEC IT college project.
